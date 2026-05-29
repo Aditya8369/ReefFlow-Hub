@@ -1,0 +1,52 @@
+[
+  {
+    "id": 201,
+    "title": "Fix: CLI JSON formatter fails when queries return empty rows",
+    "repo": "withcoral/coral",
+    "type": "Issue",
+    "state": "open",
+    "author": "dev_runner",
+    "assigned_to": "John Max",
+    "created_at": "2026-05-27T10:00:00Z"
+  },
+  {
+    "id": 202,
+    "title": "Feature: Implement SQLite and DuckDB file backends in Coral",
+    "repo": "withcoral/coral",
+    "type": "Issue",
+    "state": "open",
+    "author": "alicia_codes",
+    "assigned_to": "unassigned",
+    "created_at": "2026-05-28T08:15:00Z"
+  },
+  {
+    "id": 203,
+    "title": "chore: bump version to 0.4.2",
+    "repo": "withcoral/coral",
+    "type": "Pull Request",
+    "state": "open",
+    "author": "github-actions",
+    "assigned_to": "John Max",
+    "created_at": "2026-05-29T02:00:00Z"
+  },
+  {
+    "id": 204,
+    "title": "Fix: command lint throws on Windows paths with spaces",
+    "repo": "withcoral/coral",
+    "type": "Issue",
+    "state": "closed",
+    "author": "rushabh_m",
+    "assigned_to": "John Max",
+    "created_at": "2026-05-25T14:20:00Z"
+  },
+  {
+    "id": 205,
+    "title": "docs: update readme with setup guide and SQL examples",
+    "repo": "withcoral/coral",
+    "type": "Pull Request",
+    "state": "closed",
+    "author": "rushabh_m",
+    "assigned_to": "John Max",
+    "created_at": "2026-05-26T11:00:00Z"
+  }
+]

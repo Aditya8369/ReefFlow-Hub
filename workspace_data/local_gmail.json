@@ -1,0 +1,38 @@
+[
+  {
+    "id": 301,
+    "sender": "maintainers@withcoral.com",
+    "subject": "Thank you for contributing to Coral!",
+    "body": "Hi Rushabh, we reviewed your PR for fixing Windows linting issues and merged it! Welcome to the contributors community.",
+    "received_at": "2026-05-28T18:30:00Z",
+    "is_unread": true,
+    "label": "Work"
+  },
+  {
+    "id": 302,
+    "sender": "newsletter@devflow.org",
+    "subject": "This Week in Developer Tooling & Productivity Agents",
+    "body": "Welcome to another issue of DevFlow newsletter. Today we talk about local-first workflows, DuckDB, Coral, and next-gen AI coding pair programmers.",
+    "received_at": "2026-05-29T06:00:00Z",
+    "is_unread": true,
+    "label": "Update"
+  },
+  {
+    "id": 303,
+    "sender": "mom@family.net",
+    "subject": "Weekend plans?",
+    "body": "Hey Rushabh, let us know if you're coming over for Sunday dinner. Love, Mom.",
+    "received_at": "2026-05-29T07:45:00Z",
+    "is_unread": false,
+    "label": "Personal"
+  },
+  {
+    "id": 304,
+    "sender": "alerts@github.com",
+    "subject": "[GitHub] Security Alert: dependency bump required in React-App",
+    "body": "A vulnerability was found in one of your dependencies. Please bump package versions as soon as possible.",
+    "received_at": "2026-05-28T04:12:00Z",
+    "is_unread": false,
+    "label": "Update"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 101,
+    "title": "Configure Coral file-backed source specification",
+    "status": "In Progress",
+    "priority": "High",
+    "due_date": "2026-05-29",
+    "project": "DevFlow Workspace Hub"
+  },
+  {
+    "id": 102,
+    "title": "Design index.css styling with dark glassmorphism",
+    "status": "Todo",
+    "priority": "High",
+    "due_date": "2026-05-29",
+    "project": "DevFlow Workspace Hub"
+  },
+  {
+    "id": 103,
+    "title": "Set up Node Express API server to execute CLI commands",
+    "status": "Todo",
+    "priority": "High",
+    "due_date": "2026-05-29",
+    "project": "DevFlow Workspace Hub"
+  },
+  {
+    "id": 104,
+    "title": "Write interactive SQL Console React Component",
+    "status": "Todo",
+    "priority": "Medium",
+    "due_date": "2026-05-30",
+    "project": "DevFlow Workspace Hub"
+  },
+  {
+    "id": 105,
+    "title": "Clean up temporary test files and run final validation",
+    "status": "Todo",
+    "priority": "Low",
+    "due_date": "2026-05-31",
+    "project": "DevFlow Workspace Hub"
+  },
+  {
+    "id": 106,
+    "title": "Refactor database columns schema documentation",
+    "status": "Done",
+    "priority": "Low",
+    "due_date": "2026-05-25",
+    "project": "Documentation"
+  }
+]

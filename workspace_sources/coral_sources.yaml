@@ -1,0 +1,114 @@
+name: local_hub
+version: 0.1.0
+dsl_version: 3
+description: Query local developer workspace agenda, tasks, GitHub repositories, and Gmail.
+backend: file
+tables:
+  - name: calendar
+    description: Daily developer agenda and events
+    format: json
+    source:
+      location: file:///c:/Users/Rushabh Mahajan/Documents/VS Code/WeMakeDevs/workspace_data/local_calendar.json
+    columns:
+      - name: id
+        type: Int64
+        description: Unique event identifier
+      - name: summary
+        type: Utf8
+        description: Title or summary of the event
+      - name: start_time
+        type: Utf8
+        description: Event start date and time
+      - name: end_time
+        type: Utf8
+        description: Event end date and time
+      - name: location
+        type: Utf8
+        description: Meeting room or link
+      - name: description
+        type: Utf8
+        description: Brief details about the agenda
+
+  - name: tasks
+    description: Notion tasks and development backlog
+    format: json
+    source:
+      location: file:///c:/Users/Rushabh Mahajan/Documents/VS Code/WeMakeDevs/workspace_data/local_tasks.json
+    columns:
+      - name: id
+        type: Int64
+        description: Task identifier
+      - name: title
+        type: Utf8
+        description: Title of the task
+      - name: status
+        type: Utf8
+        description: Status (Todo, In Progress, Done)
+      - name: priority
+        type: Utf8
+        description: Priority (High, Medium, Low)
+      - name: due_date
+        type: Utf8
+        description: Due date for completion
+      - name: project
+        type: Utf8
+        description: Associated workspace project name
+
+  - name: github
+    description: GitHub repository issues and pull requests
+    format: json
+    source:
+      location: file:///c:/Users/Rushabh Mahajan/Documents/VS Code/WeMakeDevs/workspace_data/local_github.json
+    columns:
+      - name: id
+        type: Int64
+        description: GitHub issue/PR ID
+      - name: title
+        type: Utf8
+        description: Title of the issue or PR
+      - name: repo
+        type: Utf8
+        description: Repository name
+      - name: type
+        type: Utf8
+        description: Type (Issue or Pull Request)
+      - name: state
+        type: Utf8
+        description: State (open or closed)
+      - name: author
+        type: Utf8
+        description: GitHub username of author
+      - name: assigned_to
+        type: Utf8
+        description: Developer assigned to work on it
+      - name: created_at
+        type: Utf8
+        description: Date and time of creation
+
+  - name: gmail
+    description: Developer email inbox and communications
+    format: json
+    source:
+      location: file:///c:/Users/Rushabh Mahajan/Documents/VS Code/WeMakeDevs/workspace_data/local_gmail.json
+    columns:
+      - name: id
+        type: Int64
+        description: Email message identifier
+      - name: sender
+        type: Utf8
+        description: Email sender address
+      - name: subject
+        type: Utf8
+        description: Subject line
+      - name: body
+        type: Utf8
+        description: Content body of the email
+      - name: received_at
+        type: Utf8
+        description: Date and time received
+      - name: is_unread
+        type: Boolean
+        description: Unread status (true if unread)
+      - name: label
+        type: Utf8
+        description: Category label (Work, Update, Personal)
